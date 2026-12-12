@@ -36,8 +36,14 @@ export function Drawer({
       else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     };
     panel?.addEventListener("keydown", trap);
-    return () => { panel?.removeEventListener("keydown", trap); previous?.focus(); };
-  }, []);
+    return () => {
+      panel?.removeEventListener("keydown", trap);
+      if (previous && previous !== document.body && previous.isConnected) previous.focus();
+      else if (captureView === "bibliography-view") {
+        document.querySelector<HTMLElement>('[title^="Literaturverzeichnis"]')?.focus();
+      }
+    };
+  }, [captureView]);
 
   return (
     <>

@@ -306,7 +306,13 @@ export function ExhibitionCanvas(props: CanvasProps) {
           shadows={!captureMode}
           camera={{ position: [0, 3.3, 18.5], fov: 43, near: 0.1, far: 190 }}
           gl={{ antialias: !captureMode, alpha: false, powerPreference: "high-performance", stencil: false }}
-          onCreated={({ gl }) => {
+          onCreated={({ gl, setDpr }) => {
+            const debug = gl.getContext().getExtension("WEBGL_debug_renderer_info");
+            const renderer = debug ? String(gl.getContext().getParameter(debug.UNMASKED_RENDERER_WEBGL)) : "";
+            if (/swiftshader|llvmpipe|software/i.test(renderer)) {
+              setDpr(0.65);
+              gl.shadowMap.enabled = false;
+            }
             gl.toneMapping = THREE.ACESFilmicToneMapping;
             gl.outputColorSpace = THREE.SRGBColorSpace;
             gl.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -319,12 +325,14 @@ export function ExhibitionCanvas(props: CanvasProps) {
             <DustField />
             <HeroFacade entered={entered} instant={captureMode} />
             {CHAMBER_SCENES.map((Scene, index) => (
-              <ChamberVisibility key={chambers[index].id} index={index} spacing={CHAMBER_SPACING} progressRef={progressRef}>
-                <Scene />
-                {entered && activeIndex === index && (
-                  <WorldHotspots hotspots={hotspots.filter((h) => h.chamber_id === chambers[index].id)} onSelect={onHotspot} />
-                )}
-              </ChamberVisibility>
+              Math.abs(index - activeIndex) <= 1 ? (
+                <ChamberVisibility key={chambers[index].id} index={index} spacing={CHAMBER_SPACING} progressRef={progressRef}>
+                  <Scene />
+                  {entered && activeIndex === index && (
+                    <WorldHotspots hotspots={hotspots.filter((h) => h.chamber_id === chambers[index].id)} onSelect={onHotspot} />
+                  )}
+                </ChamberVisibility>
+              ) : null
             ))}
             <SceneReadiness onReady={onReady} />
           </Suspense>

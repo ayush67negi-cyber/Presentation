@@ -68,14 +68,15 @@ export function ExhibitionExperience({ initialContent }: { initialContent: Exhib
   const [loadProgress, setLoadProgress] = useState(0);
   const [entered, setEntered] = useState(false);
   const [preloaderMounted, setPreloaderMounted] = useState(true);
-  const [activeIndex, setActiveIndex] = useState(0);
-  const [journeyProgress, setJourneyProgress] = useState(0);
+  const initialChamber = deepLinked ? deepChamber : 0;
+  const [activeIndex, setActiveIndex] = useState(initialChamber);
+  const [journeyProgress, setJourneyProgress] = useState(initialChamber / 5);
   const [drawer, setDrawer] = useState<DrawerState>(null);
   const [notesOpen, setNotesOpen] = useState(false);
   const [startedAt, setStartedAt] = useState(0);
   const [fullscreen, setFullscreen] = useState(false);
 
-  const progressRef = useRef(0);
+  const progressRef = useRef(initialChamber);
   const trackRef = useRef<HTMLDivElement>(null);
   const lenisRef = useRef<Lenis | null>(null);
   const programmaticTarget = useRef<number | null>(null);
@@ -171,8 +172,10 @@ export function ExhibitionExperience({ initialContent }: { initialContent: Exhib
   }, [captureMode]);
 
   const enter = useCallback(() => {
+    if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
     setEntered(true);
     setStartedAt(Date.now());
+    requestAnimationFrame(() => document.querySelector<HTMLElement>(".hud-brand")?.focus({ preventScroll: true }));
     window.setTimeout(() => setPreloaderMounted(false), captureMode ? 0 : 1350);
   }, [captureMode]);
 
@@ -189,10 +192,16 @@ export function ExhibitionExperience({ initialContent }: { initialContent: Exhib
       window.scrollTo(0, deepChamber * CHAPTER_SCROLL_VH * window.innerHeight);
       if (captureParam === "comparison") setDrawer({ type: "comparison" });
       if (captureParam === "bibliography") setDrawer({ type: "bibliography" });
-      if (captureParam === "notes") setNotesOpen(true);
+        if (captureParam === "notes") setNotesOpen(true);
+      if (!captureMode) {
+        window.setTimeout(() => {
+          window.scrollTo(0, deepChamber * CHAPTER_SCROLL_VH * window.innerHeight);
+          ScrollTrigger.update();
+        }, 140);
+      }
     });
     return () => cancelAnimationFrame(frame);
-  }, [deepLinked, ready, webgl, deepChamber, captureParam]);
+  }, [deepLinked, ready, webgl, deepChamber, captureParam, captureMode]);
 
   useEffect(() => {
     if (!captureMode) return;
@@ -204,7 +213,7 @@ export function ExhibitionExperience({ initialContent }: { initialContent: Exhib
   }, [captureMode, captureParam, ready, entered, sceneReady, webgl]);
 
   useEffect(() => {
-    if (!entered || webgl !== "available" || !trackRef.current) return;
+    if (!entered || captureMode || webgl !== "available" || !trackRef.current) return;
     gsap.registerPlugin(ScrollTrigger);
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const lenis = new Lenis({
@@ -263,12 +272,12 @@ export function ExhibitionExperience({ initialContent }: { initialContent: Exhib
   useEffect(() => {
     const keydown = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement;
-      if (target.matches("input, textarea, select, [contenteditable='true']")) return;
       if (event.key === "Escape") {
         if (drawer) setDrawer(null);
         else if (notesOpen) setNotesOpen(false);
         return;
       }
+      if (target.matches("input, textarea, select, [contenteditable='true']")) return;
       if (drawer || !entered || webgl !== "available") return;
       if (event.key === "ArrowRight") { event.preventDefault(); navigate(activeIndex + 1); }
       else if (event.key === "ArrowLeft") { event.preventDefault(); navigate(activeIndex - 1); }

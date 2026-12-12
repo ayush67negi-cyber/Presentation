@@ -1,0 +1,25 @@
+{
+  "name": "Aenne Burda 3D Exhibition — UI & Storyboard",
+  "colors": {
+    "ivory": "#F5F1E8",
+    "brass": "#C5A059",
+    "ink": "#171615",
+    "crimson": "#9B2324",
+    "slateBlue": "#3A4E5C"
+  },
+  "typography": {
+    "editorial": "Cormorant Garamond",
+    "interface": "Plus Jakarta Sans",
+    "opacityTiers": [
+      1,
+      0.8,
+      0.55
+    ]
+  },
+  "frames": [
+    "01-hero-preloader.svg",
+    "02-chamber-hud-overlay.svg",
+    "03-film-vs-realitaet.svg",
+    "04-bibliography-view.svg"
+  ]
+}

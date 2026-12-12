@@ -22,6 +22,8 @@ npm run lint
 npm run typecheck
 npm test
 npm run build
+npm run smoke   # bei laufendem Production-Server auf Port 3001
+npm run design  # editierbare SVG-Frames neu erzeugen
 ```
 
 ## Bedienung
@@ -47,7 +49,7 @@ Die Migrationen und Seeds liegen in `supabase/migrations/`. Ein erneutes Befüll
 
 ## Performance
 
-Der Eingang initialisiert Texturen und kompiliert nur die zunächst sichtbaren Kammern; spätere Kammern kompilieren hinter dem Korridornebel. Nicht sichtbare Kammern und räumliche HTML-Hotspots anderer Kapitel werden nicht gerendert. Schatten werden während der Kamerafahrt gedrosselt statt für jedes statische Objekt pro Frame neu berechnet.
+Der Eingang initialisiert Texturen und kompiliert nur die zunächst sichtbaren Kammern; spätere Kammern kompilieren hinter dem Korridornebel. Nur die aktive und die unmittelbar benachbarten Kammern werden gemountet; räumliche HTML-Hotspots anderer Kapitel werden nicht gerendert. Software-Renderer wie SwiftShader/llvmpipe erhalten automatisch ein reduziertes DPR ohne dynamische Schatten. Schatten werden während der Kamerafahrt gedrosselt statt für jedes statische Objekt pro Frame neu berechnet.
 
 ## Design-Artefakte & Grenzen
 
