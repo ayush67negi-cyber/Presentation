@@ -1,0 +1,198 @@
+{
+  "chambers": [
+    {
+      "id": "00000000-0000-4000-8000-000000000000",
+      "slug": "prolog-forschungsfrage",
+      "order_index": 0,
+      "era_label": "PROLOG · 1949–1954 → 1987+",
+      "title": "Eine Erfolgsgeschichte. Vier Leerstellen.",
+      "subtitle": "Einleitung · Forschungsfrage & zentrale These",
+      "film_perspective": "Der zweiteilige Fernsehfilm „Aenne Burda – Die Wirtschaftswunderfrau“ (2018) erzählt, wie Anna „Aenne“ Burda zwischen 1949 und 1954 in Offenburg aus dem Schatten ihres Mannes Franz tritt, einen kleinen Verlag übernimmt und Burda Moden aufbaut. Persönliche Ehe- und Familienkonflikte tragen die großen gesellschaftlichen Fragen der Nachkriegszeit. Forschungsseitig lässt sich dies als „Herstory“ lesen: Die Zentrierung einer weiblichen Erinnerungsfigur kann strukturelle Bedingungen kleiner erscheinen lassen, als sie waren.",
+      "historical_reality": "Zentrale These (wortgetreu): Der Film zeigt echte wirtschaftliche, rechtliche und gesellschaftliche Probleme der Jahre 1949 bis 1954. Er verkürzt aber ein wachsendes Unternehmen auf die Erfolgsgeschichte einer mutigen Außenseiterin. Dadurch treten vier Zusammenhänge in den Hintergrund: die bereits in der NS-Zeit gewachsene Druckinfrastruktur des Verlags, das finanzielle Sicherheitsnetz, das Aenne Burda von anderen Frauen unterschied, die Rolle von Burda Moden als Alltagsmotor in einer größeren Konsumkette und die spätere Entwicklung zu einem internationalen Verlag mit privatem kulturellem Einfluss. So entsteht ein positives und vereinfachtes Bild der westdeutschen Nachkriegswirtschaft.",
+      "key_quote": "Inwiefern verkürzt der Fernsehfilm „Aenne Burda – Die Wirtschaftswunderfrau“ (2018) ein wachsendes Wirtschaftsunternehmen mit späterer kultureller „Soft Power“ auf eine persönliche Aufstiegsgeschichte – und welches Bild der westdeutschen Nachkriegswirtschaft entsteht dadurch?",
+      "camera_position": { "x": 0, "y": 3.1, "z": 13, "target": [-1.25, 2.8, -5], "fov": 43 }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "slug": "konsumkultur-ns-vorgeschichte",
+      "order_index": 1,
+      "era_label": "KAMMER 01 · KAPITEL 5.1 · 1949–1952",
+      "title": "Vom Mangel zur Konsumkultur",
+      "subtitle": "Burda Moden und die ausgeblendete NS-Vorgeschichte",
+      "film_perspective": "Paris erscheint als dunkler, ruhiger und verschlossener Salon: Aenne trägt ein dunkelrotes Kostüm; die französische Designerin sitzt im Abendkleid. Der Blick durch mehrfach geteilte Fensterrahmen wirkt wie ein trennendes Gitter. Ihre Ablehnung kann als kulturelle Distanz oder als Skepsis gegenüber einer Frau aus der Provinz gelesen werden. Dem stellt Teil 2 eine laute, schnelle, modern wirkende Druckmaschine in schräger Nahaufnahme gegenüber.",
+      "historical_reality": "Schnittmuster und illustrierte Mode waren keine Erfindung von 1949: „Der Bazar“ veröffentlichte sie bereits im 19. Jahrhundert. Burdas Innovation lag in Massenproduktion und Vermarktung: „Favorit“ erschien im Oktober 1949, „Burda Moden“ im Januar 1950 mit 100.000 Exemplaren; ab 1952 lag jedem Heft ein Schnittmusterbogen bei. Zugleich erzeugt der Erzählbeginn 1949 eine falsche „Stunde Null“. Das Offenburger Druck- und Verlagshaus war bereits während der NS-Zeit durch politische Anpassung und „Arisierung“ gewachsen und verfügte über Maschinen, Personal und Erfahrung. Eine persönliche Beteiligung Aenne Burdas an diesen Vorgängen belegt die Forschung nicht.",
+      "key_quote": "Das Besondere an Burda Moden war also nicht das Schnittmuster selbst, sondern die moderne Massenproduktion und Vermarktung für die wachsende Konsumkultur.",
+      "camera_position": { "x": 0.2, "y": 3.0, "z": 13, "target": [1.15, 2.3, -4], "fov": 44 }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "slug": "recht-finanzielles-sicherheitsnetz",
+      "order_index": 2,
+      "era_label": "KAMMER 02 · KAPITEL 5.2 · 1900 / 1949–1958",
+      "title": "Gleichberechtigung auf Papier",
+      "subtitle": "Grundgesetz, BGB und das finanzielle Sicherheitsnetz",
+      "film_perspective": "Beim Streit über ein eigenes Bankkonto argumentiert Franz, Aenne könne ohne Konto kein Unternehmen führen. Beim Notartermin zur Übernahme des Verlags in Lahr versucht er, Schulden in Höhe von 2.000.000 Mark zu verbergen und wichtige Unterlagen zurückzuhalten. Aenne unterschreibt einen Vertrag, dessen Inhalt sie nicht vollständig kennt. Der Film überträgt den Verlag zudem als eine Art Ausgleich für Franz’ Untreue.",
+      "historical_reality": "Art. 3 Abs. 2 GG versprach 1949 Gleichberechtigung; Art. 117 Abs. 1 GG setzte eine Anpassungsfrist bis 31. März 1953. Doch §§ 1354, 1356 und 1363 BGB von 1900 sicherten Entscheidungsmacht und Vermögensverwaltung des Mannes sowie die „Hausfrauenehe“. Das Gleichberechtigungsgesetz folgte erst 1957 und trat am 1. Juli 1958 in Kraft; die Hausfrauenehe endete rechtlich erst am 1. Juli 1977. Zugleich unterschieden Franz Burdas Kapital, Räume und Verlag Aenne von Arbeiterfrauen, Kriegerwitwen und alleinerziehenden Müttern.",
+      "key_quote": "Die Gesetze waren für alle Frauen gleich, die Möglichkeiten waren es nicht.",
+      "camera_position": { "x": 0, "y": 3.15, "z": 13, "target": [-1.15, 2.45, -4], "fov": 43 }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "slug": "alltagskonsum-haushaltsoekonomie",
+      "order_index": 3,
+      "era_label": "KAMMER 03 · KAPITEL 5.3 · HEILIGABEND",
+      "title": "Der Alltag als Wirtschaftsmotor",
+      "subtitle": "Produktionskette, Konsumversprechen und Haushaltsökonomie",
+      "film_perspective": "Das Titelblatt von „Favorit Moden“ bündelt einen niedrigen Preis, zwei Schnittbogen und ein „Mode-TOTO“. In der Werkstatt an Heiligabend brennen helle Studiolampen, während draußen kaltes blaues Dunkel liegt und die Arbeit weitergeht. Kurz darauf sitzt ein Sohn im dunklen Kinderzimmer an einem Schreibtisch; Hubert liegt mit einem Holzspielzeug auf dem Bett. Aus dem Off ruft Franz: „Du machst dich zum Gespött der ganzen Stadt!“",
+      "historical_reality": "Redaktion, Druck, Heftverkäufe und Anzeigen finanzieren neue Hefte und Arbeitsplätze; zugleich entsteht Nachfrage nach Stoffen, Garn, Knöpfen, Nähmaschinen und lokalem Handel. Verlagsumsatz ist jedoch nicht mit dem BIP-Beitrag gleichzusetzen: Für die Volkswirtschaft zählt nur inländische Wertschöpfung. Unbezahltes Nähen entlastete das Familienbudget und kam häufig zur Erwerbsarbeit hinzu — Becker-Schmidts „doppelte Vergesellschaftung“. Der Film übersetzt diese Struktur in Modernitätsgefühl und privaten Ehestreit.",
+      "key_quote": "Du machst dich zum Gespött der ganzen Stadt!",
+      "camera_position": { "x": 0.2, "y": 3.0, "z": 13, "target": [1.2, 2.4, -4], "fov": 44 }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "slug": "internationalisierung-soft-power",
+      "order_index": 4,
+      "era_label": "KAMMER 04 · KAPITEL 5.4 · 1954 → MÄRZ 1987",
+      "title": "Jenseits von Offenburg",
+      "subtitle": "Vom regionalen Underdog zur privaten kulturellen „Soft Power“",
+      "film_perspective": "Der Film beginnt 1949 und endet 1954, kurz nach dem ersten großen Erfolg in Deutschland. Die Handlung bleibt fast vollständig in Offenburg und Baden; die einzige größere Reise endet mit der Abweisung in Paris. Der Schluss hält die Geschichte an einem Punkt fest, an dem die internationale Verlagsgeschichte eigentlich erst beginnt.",
+      "historical_reality": "International gehandelt wurden vor allem Zeitschriften, Schnittmuster, Lizenzen und Druckpartnerschaften — nicht fertige Kleidung in großen Mengen. Export und Auslandslizenz haben unterschiedliche Wirkungen auf inländische Produktion und Arbeitsplätze. Seit den 1960er/1970er Jahren expandierte Burda; im März 1987 erschien eine russischsprachige Ausgabe, die als erste westliche Modezeitschrift in der Sowjetunion gilt. Ihre Wirkung lässt sich vorsichtig als private kulturelle Soft Power beschreiben, nicht als staatliche Außenpolitik oder nachgewiesener politischer Einfluss Aenne Burdas.",
+      "key_quote": "Indem der Film 1954 endet, bleibt das Wirtschaftswunder klein, regional und emotional sicher.",
+      "camera_position": { "x": 0, "y": 3.2, "z": 13, "target": [-1.2, 2.8, -5], "fov": 44 }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "slug": "schluss-methodik-literatur",
+      "order_index": 5,
+      "era_label": "KAMMER 05 · KAPITEL 6 · SYNTHESE",
+      "title": "Was erinnert wird. Was fehlt.",
+      "subtitle": "Schluss, vier Kernbefunde, Methodik & Literatur",
+      "film_perspective": "Der Film zeigt reale Probleme — teure Mode, ungleiche Gesetze und den Druck auf arbeitende Mütter — und feiert legitim eine Unternehmerin. Er erzählt wirtschaftliche Strukturen jedoch als Hindernisse, die eine mutige Einzelne überwindet, und trennt ihre Geschichte von schwierigen Vorbedingungen und späteren Folgen.",
+      "historical_reality": "Vier Befunde tragen die Schlussfolgerung: (1) Der Beginn 1949 blendet die in der NS-Zeit gewachsene Druckinfrastruktur aus. (2) Rechtliche Grenzen werden sichtbar, das finanzielle Sicherheitsnetz und Klasse jedoch verschwiegen. (3) Produktionskette und unbezahlte Hausarbeit werden zu Modernität und privatem Ehestreit. (4) Das Ende 1954 lässt Internationalisierung und kulturellen Einfluss aus. Die qualitative Szenenanalyse mit historischer Kontextualisierung erlaubt keine Aussagen zur Publikumswirkung; Export- und Auflagenangaben bedürften Archivarbeit.",
+      "key_quote": "Erinnerungskultur heißt hier also nicht nur, was erinnert wird, sondern auch, was weggelassen wird.",
+      "camera_position": { "x": 0, "y": 3.4, "z": 13.5, "target": [-0.9, 3.0, -5], "fov": 45 }
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "chamber_id": "00000000-0000-4000-8000-000000000000",
+      "title": "„Herstory“ & Erinnerungsfigur",
+      "film_timestamp": "Erzählrahmen · 1949–1954",
+      "scene_analysis": "Die Arbeit untersucht keine Kunstwertung und keine vollständige Verlagsgeschichte, sondern wie populäres Geschichtsfernsehen wirtschaftliche Strukturen in persönliche Konflikte übersetzt. Die Analyse trennt drei Ebenen: Was zeigt der Film? Was belegen die Quellen? Was ist eigene Interpretation?",
+      "historical_context": "Docudramen verdichten historische Ereignisse und bringen unterschiedliche Erinnerungen zusammen (Ebbrecht-Hartmann, 2007, 2020). Deutsche Event-Miniserien bereiten Geschichte für ein Massenpublikum auf (Hall, 2016). „Herstory“ rückt weibliche Perspektiven ins Zentrum (Becker & Hagedoorn, 2021); dabei können strukturelle Bedingungen hinter der Person zurücktreten.",
+      "citation_keys": ["film", "ebbrecht2007", "ebbrecht2020", "hall2016", "beckerhagedoorn2021"],
+      "position_3d": { "x": -3.5, "y": 3.2, "z": -2.5 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "chamber_id": "00000000-0000-4000-8000-000000000000",
+      "title": "Forschungslücke & Zielsetzung",
+      "film_timestamp": "Kapitel 3 · Eine begrenzte wirtschaftliche Analyse",
+      "scene_analysis": "Der Beitrag prüft bewusst klein, welche wirtschaftlichen Bedingungen der Film sichtbar macht und welche er ausblendet. Er verbindet an einem Fall Wirtschaftsgeschichte, Rechtsgeschichte und Filmanalyse.",
+      "historical_context": "Das Wirtschaftswunder gilt in der Forschung nicht als Wunder, sondern als Ergebnis von Arbeit, Investitionen und günstigen Bedingungen — etwa Währungsreform, Regulierungsabbau und einer jungen, wachsenden Bevölkerung (Dumke, 1990). Der Alltagskonsum der Familien steht dabei selten im Zentrum.",
+      "citation_keys": ["dumke1990", "berger2025", "moeller1997"],
+      "position_3d": { "x": 3.5, "y": 3.1, "z": -5 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "chamber_id": "00000000-0000-4000-8000-000000000001",
+      "title": "Paris & die ältere Modegeschichte",
+      "film_timestamp": "Teil 1 · 01:09:08–01:09:42  |  Teil 2 · 00:28:06",
+      "scene_analysis": "Dunkle Holzwände, Kronleuchter, Abendkleid und die Rücken-/Über-die-Schulter-Perspektive inszenieren Paris distanziert. Bei 01:09:42 trennen die Fensterrahmen die Frauen wie ein Gitter. Dem statischen Salon steht bei 00:28:06 die schräg und nah gefilmte, laufende Druckmaschine mit farbigen Bögen von „Favorit Moden“ gegenüber. Die Deutung der Ablehnung bleibt ausdrücklich Interpretation.",
+      "historical_context": "Selbstgenähte Kleidung konnte schon vor 1950 Mode und Geschmack ausdrücken (Przybyszewski, 2021; Fernandez, 1994). „Der Bazar“ publizierte bereits im 19. Jahrhundert Modebilder und Schnittmuster (Barthold, 2021). Burdas Innovation: „Favorit“ (Oktober 1949), „Burda Moden“ (Januar 1950, 100.000 Exemplare) und ab 1952 der Schnittmusterbogen als massenproduziertes, vermarktetes Angebot. Törnvalls Schweden-Studien dienen nur als Vergleichsfall, nicht als Beleg für deutsche Verhältnisse.",
+      "citation_keys": ["blb2018", "grabitz2003", "barthold2021", "przybyszewski2021", "fernandez1994", "tornvall2022", "tornvall2023"],
+      "position_3d": { "x": -3.5, "y": 2.8, "z": -1.5 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000004",
+      "chamber_id": "00000000-0000-4000-8000-000000000001",
+      "title": "Die falsche „Stunde Null“",
+      "film_timestamp": "Erzählbeginn · 1949  |  ausgeblendete Vorgeschichte vor 1949",
+      "scene_analysis": "Indem der Film erst 1949 einsetzt, erscheint der Aufstieg als Neubeginn einer mutigen Außenseiterin. Die vorhandene technische und personelle Grundlage des Hauses tritt hinter der persönlichen Leistung zurück.",
+      "historical_context": "Frei, Schanetzky und Steinbacher (2026) zeigen das starke Wachstum des Offenburger Druck- und Verlagshauses während der NS-Zeit durch politische Anpassung und „Arisierung“ — die erzwungene Übernahme jüdischer Geschäfte und Unternehmen. Auch in der Besatzungszeit blieb der Betrieb stark. Die Forschung belegt keine persönliche Beteiligung Aenne Burdas, wohl aber eine vor 1949 vorhandene Infrastruktur aus Maschinen, Personal und Erfahrung.",
+      "citation_keys": ["frei2026"],
+      "position_3d": { "x": 3.7, "y": 2.4, "z": -2 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000005",
+      "chamber_id": "00000000-0000-4000-8000-000000000002",
+      "title": "Bankkonto & Notartermin in Lahr",
+      "film_timestamp": "Teil 1 · 01:18:48  |  Teil 1 · 01:25:20",
+      "scene_analysis": "Bei 01:18:48 verbindet der Streit ums eigene Konto Geld, Recht und Macht in der Ehe. Bei 01:25:20 verschweigt Franz beim Notartermin zur Verlagsübernahme in Lahr 2.000.000 Mark Schulden und wichtige Unterlagen; Aenne unterschreibt ohne vollständige Kenntnis.",
+      "historical_context": "Art. 3 Abs. 2 GG (1949): Gleichberechtigung. Art. 117 Abs. 1 GG: Anpassung bis 31. März 1953. BGB (1900): § 1354 — der Mann entschied in allen Angelegenheiten des gemeinsamen Lebens; § 1356 — die Frau führte den Haushalt und durfte nur mit Vereinbarkeit ihrer Pflichten arbeiten; § 1363 — der Mann verwaltete ihr eingebrachtes Vermögen. Die Frist 1953 verstrich; Gerichte stützten die Hausfrauenehe 1953–1958 weiter (Etzold, 2019).",
+      "citation_keys": ["gg", "bgb", "gleichberg", "etzold2019", "ruble2023"],
+      "position_3d": { "x": -2.6, "y": 2.0, "z": -1.5 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000006",
+      "chamber_id": "00000000-0000-4000-8000-000000000002",
+      "title": "Klasse & finanzielles Sicherheitsnetz",
+      "film_timestamp": "Rechtskontext · 1949 / 1953 / 1957–1958 / 1976–1977",
+      "scene_analysis": "Der Film zeigt rechtliche Ungleichheit, stellt die Übertragung des Verlags aber als privaten Ausgleich für Untreue dar. Dadurch wird weniger sichtbar, wie sehr Klasse und finanzielle Absicherung unternehmerische Handlungsfähigkeit bedingten.",
+      "historical_context": "Aenne wuchs als Eisenbahnertochter in einfachen Verhältnissen auf, erhielt durch die Ehe jedoch Zugang zu Kapital, Räumen und einem Verlag. Arbeiterfrauen, Kriegerwitwen und alleinerziehende Mütter besaßen dieses Netz nicht (Moeller, 1989; Heineman, 2000). Das Gleichberechtigungsgesetz: Bundestagsbeschluss 3. Mai 1957, Verkündung 18. Juni 1957, Inkrafttreten 1. Juli 1958. 1959 erklärte das BVerfG das väterliche Entscheidungsrecht bei Erziehungsstreit für nichtig. Das 1. EheRG vom 14. Juni 1976 beendete die Hausfrauenehe ab 1. Juli 1977 (Plett, 2004).",
+      "citation_keys": ["gleichberg", "eherg", "ruble2023", "plett2004", "moeller1989", "heineman2000"],
+      "position_3d": { "x": 3.5, "y": 3.0, "z": -4.5 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000007",
+      "chamber_id": "00000000-0000-4000-8000-000000000003",
+      "title": "Preis, Produkt & Wertschöpfungskette",
+      "film_timestamp": "Teil 2 · 00:28:06  |  Teil 2 · 00:15:40",
+      "scene_analysis": "Das Titelblatt trägt „MODE · WÄSCHE · HANDARBEITEN“, „mit allen Modellen auf 2 Schnittbogen“, 1,40 DM Einzelpreis und 1,20 DM im Abo. „Mode-TOTO“ verspricht „2 Nähmaschinen, 1 Damenfahrrad, 20 Stoffcoupons“. Bei 00:15:40 arbeiten Beschäftigte an Heiligabend unter hellen Studiolampen weiter und sagen „Frohe Weihnachten!“.",
+      "historical_context": "Druck und Redaktion → Heftverkäufe und Anzeigen → neue Hefte und Arbeitsplätze; parallel entsteht Nachfrage nach Stoff, Garn, Knöpfen, Nähmaschinen und Stoffgeschäften vor Ort. Wichtig: Verlagsumsatz ≠ Beitrag zum BIP. Nur inländische Wertschöpfung zählt; Vorleistungen der Zulieferer dürfen nicht doppelt gezählt werden. Währungsreform, Wachstum und Konjunkturpolitik bilden den Makrorahmen (Dumke, 1990; Berger, 2025; Moeller, 1997).",
+      "citation_keys": ["dumke1990", "berger2025", "moeller1997"],
+      "position_3d": { "x": -3.3, "y": 3.2, "z": -2 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000008",
+      "chamber_id": "00000000-0000-4000-8000-000000000003",
+      "title": "Doppelte Vergesellschaftung",
+      "film_timestamp": "Teil 2 · 00:15:40  |  Teil 2 · 00:27:13",
+      "scene_analysis": "Der hellen, produktiven Werkstatt steht bei 00:27:13 ein stilles, verlassen wirkendes Kinderzimmer gegenüber: ein Sohn im Schein einer kleinen Schreibtischlampe, Hubert mit Holzspielzeug im Bett, Franz’ Stimme aus dem Off. Ein struktureller Konflikt um Lohn, Zeit und Anerkennung erscheint als Ehestreit.",
+      "historical_context": "Nähen zu Hause war unbezahlt, senkte aber Kleidungsausgaben im Familienbudget. Frauen verbanden es häufig mit Erwerbsarbeit: Becker-Schmidt (2010) nennt dies „doppelte Vergesellschaftung“. Das männliche Ernährermodell blieb stark; Teilzeit hing weniger mit gezielter Politik als mit Arbeitskräftemangel zusammen (von Oertzen & Rietzschel, 1997). Moeller (1989), Heineman (2000) und Weber (DGB, 1960) dokumentieren sozialen Druck und Doppelbelastung.",
+      "citation_keys": ["beckerschmidt2010", "oertzen1997", "moeller1989", "heineman2000", "weber"],
+      "position_3d": { "x": 3.6, "y": 2.2, "z": -2 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000009",
+      "chamber_id": "00000000-0000-4000-8000-000000000004",
+      "title": "Warum der Film 1954 endet",
+      "film_timestamp": "Rahmen · 1949–1954  |  Teil 1 · 01:09:08–01:09:42",
+      "scene_analysis": "Die räumliche Konzentration auf Offenburg und Baden sowie die abgewiesene Paris-Reise halten die Erzählung regional. Das Ende kurz nach dem ersten deutschen Erfolg schließt die spätere Internationalisierung aus und macht das Wirtschaftswunder emotional sicher.",
+      "historical_context": "Die internationale Ausbreitung begann erst Jahrzehnte später und erklärt nicht das Wachstum der 1950er Jahre. Die zeitliche Trennung verhindert also eine falsche Kausalität, erzeugt im Film aber zugleich eine Leerstelle: Der spätere Export westdeutscher Lebensstile über politische Grenzen hinweg verschwindet (Ebbrecht-Hartmann, 2007, 2020; Hall, 2016; Becker & Hagedoorn, 2021).",
+      "citation_keys": ["ebbrecht2007", "ebbrecht2020", "hall2016", "beckerhagedoorn2021"],
+      "position_3d": { "x": -3.6, "y": 3.0, "z": -2.5 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000010",
+      "chamber_id": "00000000-0000-4000-8000-000000000004",
+      "title": "Lizenzen, Export & private Soft Power",
+      "film_timestamp": "Jenseits des Films · 1960er/1970er → März 1987 → 1990–2022",
+      "scene_analysis": "Die Ausstellung öffnet hier bewusst den filmischen Zeitraum: Nicht Kleiderstückzahlen, sondern gedruckte Hefte, Schnittmuster, fremdsprachige Lizenzen und Druckpartnerschaften bestimmen die internationale Verlagswirtschaft.",
+      "historical_context": "In Deutschland gedruckte und exportierte Hefte schaffen Exporterlöse und inländische Arbeitsplätze; Auslandsdruck oder Lizenzen verlagern Produktionsteile. Im März 1987 erschien die russischsprachige Ausgabe, die als erste westliche Modezeitschrift in der UdSSR gilt; Auflagenberichte wären archivisch zu prüfen. Nye (2004): Einfluss durch Anziehung. Tikhomirova (2017): Westdeutsche Kleidung galt sowjetischen Frauen als Zeichen von Modernität. Dies ist privater kultureller Einfluss, keine staatliche Außenpolitik. Polen (1990–2022) und die Ukraine zeigen spätere mediale bzw. verteilte Produktion.",
+      "citation_keys": ["nye2004", "tikhomirova2017", "dabrowska2023", "amosha2024"],
+      "position_3d": { "x": 3.4, "y": 3.3, "z": -4.5 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000011",
+      "chamber_id": "00000000-0000-4000-8000-000000000005",
+      "title": "Vier Kernbefunde",
+      "film_timestamp": "Kapitel 6 · Schluss",
+      "scene_analysis": "Die Analyse bestätigt die These: Reale wirtschaftliche, rechtliche und soziale Probleme werden als persönliche Aufstiegsgeschichte erzählt. Strukturen erscheinen als Hindernisse einer Einzelnen statt als Bedingungen ungleicher Möglichkeiten.",
+      "historical_context": "I. NS-Vorgeschichte der Druckinfrastruktur ausgeblendet. II. Rechtliche Grenzen sichtbar, finanzielles Sicherheitsnetz und Klassenunterschiede verschwiegen. III. Produktionskette und unbezahlte Hausarbeit zu Modernität und Ehestreit verdichtet. IV. Schluss 1954 ohne späteren internationalen Verlag und privaten kulturellen Einfluss.",
+      "citation_keys": ["frei2026", "moeller1989", "beckerschmidt2010", "nye2004"],
+      "position_3d": { "x": -3.4, "y": 3.0, "z": -3.5 }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000012",
+      "chamber_id": "00000000-0000-4000-8000-000000000005",
+      "title": "Methodik & Forschungsgrenzen",
+      "film_timestamp": "Kapitel 4 · Sechs ausgewählte Szenen",
+      "scene_analysis": "Qualitative Filmanalyse von Figuren, Räumen, Licht und Kameraeinstellungen plus historisch-wirtschaftliche Kontextualisierung. Die sechs Zeitmarken sind 01:09:08–01:09:42, 01:18:48 und 01:25:20 in Teil 1 sowie 00:15:40, 00:27:13 und 00:28:06 in Teil 2. Eigene Deutungen werden sprachlich markiert.",
+      "historical_context": "Grenzen: nur ausgewählte Szenen; keine Publikumsforschung und daher keine Aussagen zur tatsächlichen Wirkung auf das kollektive Gedächtnis. Verlags-, Export- und Auflagenzahlen wären nur durch Archivarbeit zu prüfen. Künftig bieten sich Verlagsarchive, zeitgenössische Leserbriefe und Werbung an.",
+      "citation_keys": ["film", "blb2018", "dabrowska2023"],
+      "position_3d": { "x": 3.4, "y": 3.0, "z": -3.5 }
+    }
+  ]
+}
